@@ -6,7 +6,7 @@ OpenClaw Agent Skills Collection - 技能索引
 
 | 技能名称 | 描述 | 仓库地址 |
 |---------|------|---------|
-| free-image-gen | 免费 AI 图片生成工具，使用 Gitee AI API | [GitHub](https://github.com/suixinm/free-image-gen) |
+| skill-image-gen | 免费 AI 图片生成工具，使用 Gitee AI API | [GitHub](https://github.com/suixinm/skill-image-gen) |
 
 ---
 
@@ -21,25 +21,25 @@ OpenClaw Agent Skills Collection - 技能索引
 cd ~/.openclaw/skills/
 
 # 克隆技能
-git clone https://github.com/suixinm/free-image-gen.git
+git clone https://github.com/suixinm/skill-image-gen.git
 
 # 安装依赖
-pip install -r free-image-gen/requirements.txt
+pip install -r skill-image-gen/requirements.txt
 ```
 
 ### 方法二：一键安装（Linux/macOS）
 
 ```bash
-# 安装 free-image-gen
-cd ~/.openclaw/skills/ && git clone https://github.com/suixinm/free-image-gen.git && pip install -r free-image-gen/requirements.txt
+# 安装 skill-image-gen
+cd ~/.openclaw/skills/ && git clone https://github.com/suixinm/skill-image-gen.git && pip install -r skill-image-gen/requirements.txt
 ```
 
 ### 方法三：一键安装（Windows PowerShell）
 
 ```powershell
 cd ~/.openclaw/skills/
-git clone https://github.com/suixinm/free-image-gen.git
-pip install -r free-image-gen/requirements.txt
+git clone https://github.com/suixinm/skill-image-gen.git
+pip install -r skill-image-gen/requirements.txt
 ```
 
 ---
@@ -47,7 +47,7 @@ pip install -r free-image-gen/requirements.txt
 ## 更新技能
 
 ```bash
-cd ~/.openclaw/skills/free-image-gen
+cd ~/.openclaw/skills/skill-image-gen
 git pull
 ```
 
@@ -55,7 +55,7 @@ git pull
 
 ## 技能详情
 
-### free-image-gen
+### skill-image-gen
 
 **功能**：
 - 🆓 完全免费 - 使用 Gitee AI API
@@ -65,7 +65,7 @@ git pull
 
 **使用**：
 ```bash
-python ~/.openclaw/skills/free-image-gen/scripts/main.py --prompt "一只可爱的小猫"
+python ~/.openclaw/skills/skill-image-gen/scripts/main.py --prompt "一只可爱的小猫"
 ```
 
 **获取 API Key**：访问 https://ai.gitee.com/ 注册并获取
