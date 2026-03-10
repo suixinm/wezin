@@ -1,27 +1,86 @@
 # wezin
 
-OpenClaw Agent Skills Collection
+OpenClaw Agent Skills Collection - 技能索引
 
-## Skills
+## 技能列表
+
+| 技能名称 | 描述 | 仓库地址 |
+|---------|------|---------|
+| free-image-gen | 免费 AI 图片生成工具，使用 Gitee AI API | [GitHub](https://github.com/suixinm/free-image-gen) |
+
+---
+
+## 安装方法
+
+### 方法一：直接克隆（推荐）
+
+每个技能都是独立的 Git 仓库，直接克隆到 OpenClaw skills 目录即可：
+
+```bash
+# 进入 OpenClaw skills 目录
+cd ~/.openclaw/skills/
+
+# 克隆技能
+git clone https://github.com/suixinm/free-image-gen.git
+
+# 安装依赖
+pip install -r free-image-gen/requirements.txt
+```
+
+### 方法二：一键安装（Linux/macOS）
+
+```bash
+# 安装 free-image-gen
+cd ~/.openclaw/skills/ && git clone https://github.com/suixinm/free-image-gen.git && pip install -r free-image-gen/requirements.txt
+```
+
+### 方法三：一键安装（Windows PowerShell）
+
+```powershell
+cd ~/.openclaw/skills/
+git clone https://github.com/suixinm/free-image-gen.git
+pip install -r free-image-gen/requirements.txt
+```
+
+---
+
+## 更新技能
+
+```bash
+cd ~/.openclaw/skills/free-image-gen
+git pull
+```
+
+---
+
+## 技能详情
 
 ### free-image-gen
 
-免费 AI 图片生成工具，使用 Gitee AI API 生成图片，支持本地保存和腾讯云 COS 上传。
+**功能**：
+- 🆓 完全免费 - 使用 Gitee AI API
+- 🎨 多模型支持 - Kolors 等多种图片生成模型
+- ☁️ 云端存储 - 可选上传到腾讯云 COS
+- 📁 本地保存 - 支持保存到本地目录
 
-**功能特性：**
-- 🎨 支持多种 AI 绘画模型
-- 💾 本地保存图片
-- ☁️ 腾讯云 COS 上传支持
-- 🔄 批量生成支持
-
-**使用方法：**
+**使用**：
 ```bash
-cd skills/free-image-gen/scripts
-pip install -r ../requirements.txt
-python main.py --prompt "your prompt here"
+python ~/.openclaw/skills/free-image-gen/scripts/main.py --prompt "一只可爱的小猫"
 ```
 
-详细配置请参考 [free-image-gen/README.md](skills/free-image-gen/references/README.md)
+**获取 API Key**：访问 https://ai.gitee.com/ 注册并获取
+
+---
+
+## 贡献技能
+
+欢迎贡献新的 OpenClaw 技能！
+
+1. Fork 本仓库
+2. 在技能列表中添加你的技能信息
+3. 提交 Pull Request
+
+---
 
 ## License
 
